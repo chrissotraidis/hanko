@@ -106,4 +106,4 @@ Never attach real transcripts, recordings, customer data, phone numbers or keys
 to a public issue. Use the [private reporting guidance](SECURITY.md) for sensitive
 findings.
 
-A project license has not yet been selected. The stamp artwork is maintained as editable SVG source in `web/assets/`.
+Hanko is released under the [MIT License](LICENSE). The stamp artwork is maintained as editable SVG source in `web/assets/`.
