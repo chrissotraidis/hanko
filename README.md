@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chrissotraidis/datadoghackathon/actions/workflows/checks.yml"><img alt="Repository checks" src="https://github.com/chrissotraidis/datadoghackathon/actions/workflows/checks.yml/badge.svg"></a>
+  <a href="https://github.com/chrissotraidis/hanko/actions/workflows/checks.yml"><img alt="Repository checks" src="https://github.com/chrissotraidis/hanko/actions/workflows/checks.yml/badge.svg"></a>
   <img alt="Experimental prototype" src="https://img.shields.io/badge/status-experimental-e2b561">
   <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/frontend-vanilla_JavaScript-f7df1e">
   <img alt="Synthetic COBOL fixture" src="https://img.shields.io/badge/fixture-COBOL-739dcc">
@@ -32,8 +32,8 @@ Requires Python 3 and a modern browser. Simulation needs no account, API key,
 microphone, or phone number.
 
 ```sh
-git clone https://github.com/chrissotraidis/datadoghackathon.git
-cd datadoghackathon
+git clone https://github.com/chrissotraidis/hanko.git
+cd hanko
 cp -n web/config.example.js web/config.js
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
