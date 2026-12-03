@@ -8,6 +8,7 @@
   <img alt="Vanilla JavaScript" src="https://img.shields.io/badge/frontend-vanilla_JavaScript-f7df1e">
   <img alt="Synthetic COBOL fixture" src="https://img.shields.io/badge/fixture-COBOL-739dcc">
   <img alt="Human confirmation required" src="https://img.shields.io/badge/approval-human_confirmed-d23b3b">
+  <a href="https://discord.gg/xwHfUD2bxW"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 **AI can make the change. Who can authorize it?**
@@ -101,7 +102,8 @@ checks. Neither suite places a real call.
 ## Contribute
 
 Keep changes small and preserve the distinction between simulation, confirmation
-and release. Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a change.
+and release. Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a change. Questions are welcome on
+[Discord](https://discord.gg/xwHfUD2bxW).
 Never attach real transcripts, recordings, customer data, phone numbers or keys
 to a public issue. Use the [private reporting guidance](SECURITY.md) for sensitive
 findings.
